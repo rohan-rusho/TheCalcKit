@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="greenPrimary">#2E7D32</color>
+    <color name="greenButton">#43A047</color>
+    <color name="lightGreenBg">#EAF6EA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="textGray">#2E7D32</color>
+    <color name="textBlack">#212121</color>
+    <color name="text_primary">#2E7D32</color>
+</resources>

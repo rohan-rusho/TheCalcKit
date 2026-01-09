@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select a Calculator"
+            android:textColor="@color/greenPrimary"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- ROW 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+            <!-- Basic -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_basic"
+                style="@style/Widget.App.GridDashboardCard"
+                android:layout_weight="1">
+
+                <LinearLayout
+                    style="@style/Widget.App.GridCardContent"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:src="@drawable/ic_calculate"
+                        style="@style/Widget.App.GridCardIcon"/>
+
+                    <TextView
+                        style="@style/Widget.App.GridCardTitle"
+                        android:text="Basic"/>
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- BMI -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_bmi"
+                style="@style/Widget.App.GridDashboardCard"
+                android:layout_weight="1">
+
+                <LinearLayout
+                    style="@style/Widget.App.GridCardContent"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:src="@drawable/ic_bmi"
+                        style="@style/Widget.App.GridCardIcon"/>
+
+                    <TextView
+                        style="@style/Widget.App.GridCardTitle"
+                        android:text="BMI"/>
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <!-- ROW 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+            <!-- Percentage -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_percentage"
+                style="@style/Widget.App.GridDashboardCard"
+                android:layout_weight="1">
+
+                <LinearLayout
+                    style="@style/Widget.App.GridCardContent"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:src="@drawable/ic_percent"
+                        style="@style/Widget.App.GridCardIcon"/>
+
+                    <TextView
+                        style="@style/Widget.App.GridCardTitle"
+                        android:text="Percentage"/>
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Age -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_age"
+                style="@style/Widget.App.GridDashboardCard"
+                android:layout_weight="1">
+
+                <LinearLayout
+                    style="@style/Widget.App.GridCardContent"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:src="@drawable/ic_cake"
+                        style="@style/Widget.App.GridCardIcon"/>
+
+                    <TextView
+                        style="@style/Widget.App.GridCardTitle"
+                        android:text="Age"/>
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <!-- ROW 3 (FULL WIDTH) -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_emi"
+            style="@style/Widget.App.GridDashboardCard"
+            android:layout_width="match_parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:padding="16dp">
+
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/ic_discount"
+                    android:tint="@color/greenPrimary"
+                    android:layout_marginEnd="12dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Discount / EMI Calculator"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_primary"
+                    android:maxLines="2"
+                    android:gravity="center"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- History Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_history"
+            style="@style/Widget.App.GridDashboardCard"
+            android:layout_width="match_parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:padding="16dp">
+
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/ic_history"
+                    android:tint="@color/greenPrimary"
+                    android:layout_marginEnd="12dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="History"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/greenPrimary"
+                    android:maxLines="2"
+                    android:gravity="center"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</ScrollView>
